@@ -1,0 +1,10 @@
+title: "Александр Пронин — проекты и инструменты"
+description: "Александр Пронин — маркетолог и инженер по образованию."
+lang: ru
+url: https://goryuchnick.github.io
+theme: minima
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+exclude:
+  - README.md
