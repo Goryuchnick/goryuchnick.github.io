@@ -8,3 +8,7 @@ plugins:
   - jekyll-seo-tag
 exclude:
   - README.md
+webmaster_verifications:
+  google: "ctMT8aZ1ijkY5uacCWQL1Sf8fuiQseAjkZ-C5u_2WTA"
+  bing: "A057E512B9B3445ADF644A085E854A05"
+  yandex: "7c287ad38f1e4c7e"
