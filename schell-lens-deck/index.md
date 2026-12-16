@@ -3,6 +3,7 @@ layout: page
 title: "schell-lens-deck — скилл design-game: проектирование игры по линзам Джесси Шелла для ИИ-агента"
 description: "Skill design-game для Claude Code и OpenAI Codex ведёт игру от первой идеи до готового дизайн-документа."
 lang: ru
+last_modified_at: "2026-12-16"
 permalink: /schell-lens-deck/
 ---
 

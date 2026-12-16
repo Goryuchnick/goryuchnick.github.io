@@ -1,0 +1,23 @@
+# Александр Пронин — проекты и инструменты
+
+> Александр Пронин — маркетолог и инженер по образованию.
+
+## Проекты
+
+- [UTMka — бесплатный конструктор UTM-меток с проверкой ошибок](https://goryuchnick.github.io/utmka/): UTMka собирает ссылки с UTM-метками для рекламы и сразу показывает, какая ошибка в метке исказит отчёт в аналитике.
+- [Справкомат — справки об оплате для налогового вычета и бесплатные бухгалтерские калькуляторы](https://goryuchnick.github.io/spravkomat/): Справкомат помогает школам, клиникам, фитнес-клубам, ИП и учебным центрам выдавать клиентам справки об оплате для налогового вычета.
+- [Переводчики на каждый день — 49 бесплатных онлайн-инструментов](https://goryuchnick.github.io/perevod/): Сборник бесплатных русскоязычных калькуляторов и «переводчиков» из одной величины в другую: граммы в ложки, размеры одежды, раскладка клавиатуры, шифры, календарные расчёты.
+- [Prompt.exe — бесплатный онлайн-курс по работе с нейросетями, 22 урока](https://goryuchnick.github.io/promptexe/): Prompt.exe учит ставить задачи нейросетям так, чтобы получать от них рабочий результат.
+- [Помнишь? — дневник воспоминаний с лентой жизни (в разработке)](https://goryuchnick.github.io/pomnish/): «Помнишь?» — дневник для воспоминаний, которые вы помните, но не помните точно когда.
+- [Yantar — точечный вариативный шрифт с кириллицей](https://goryuchnick.github.io/yantar/): Yantar — открытый dot-matrix шрифт, в котором кириллица нарисована сразу, а не достроена к латинице.
+- [schell-lens-deck — скилл design-game: проектирование игры по линзам Джесси Шелла для ИИ-агента](https://goryuchnick.github.io/schell-lens-deck/): Skill design-game для Claude Code и OpenAI Codex ведёт игру от первой идеи до готового дизайн-документа.
+- [infostyle — скилл для Claude Code: проверка и правка русских текстов по информационному стилю](https://goryuchnick.github.io/infostyle/): Infostyle проверяет и правит русские тексты по правилам информационного стиля: статьи, лендинги, посты, письма, интерфейсы, рекламу.
+
+## Сайты проектов
+
+- [Александр Пронин](https://alex-pronin.ru/?utm_source=github-pages&utm_medium=git&utm_campaign=text-versions)
+- [UTMka](https://utmka.alex-pronin.ru/?utm_source=github-pages&utm_medium=git&utm_campaign=text-versions)
+- [Справкомат](https://spravkomat.ru/?utm_source=github-pages&utm_medium=git&utm_campaign=text-versions)
+- [Переводчики на каждый день](https://perevod.alex-pronin.ru/?utm_source=github-pages&utm_medium=git&utm_campaign=text-versions)
+- [Prompt.exe](https://promptexe.alex-pronin.ru/?utm_source=github-pages&utm_medium=git&utm_campaign=text-versions)
+- [Помнишь?](https://pomnish.alex-pronin.ru/?utm_source=github-pages&utm_medium=git&utm_campaign=text-versions)

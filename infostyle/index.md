@@ -3,6 +3,7 @@ layout: page
 title: "infostyle — скилл для Claude Code: проверка и правка русских текстов по информационному стилю"
 description: "Infostyle проверяет и правит русские тексты по правилам информационного стиля: статьи, лендинги, посты, письма, интерфейсы, рекламу."
 lang: ru
+last_modified_at: "2026-12-16"
 permalink: /infostyle/
 ---
 

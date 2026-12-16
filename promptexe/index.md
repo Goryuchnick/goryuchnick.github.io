@@ -3,6 +3,7 @@ layout: page
 title: "Prompt.exe — бесплатный онлайн-курс по работе с нейросетями, 22 урока"
 description: "Prompt.exe учит ставить задачи нейросетям так, чтобы получать от них рабочий результат."
 lang: ru
+last_modified_at: "2026-12-16"
 permalink: /promptexe/
 ---
 

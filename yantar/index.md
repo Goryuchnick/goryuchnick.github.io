@@ -3,6 +3,7 @@ layout: page
 title: "Yantar — точечный вариативный шрифт с кириллицей"
 description: "Yantar — открытый dot-matrix шрифт, в котором кириллица нарисована сразу, а не достроена к латинице."
 lang: ru
+last_modified_at: "2026-12-16"
 permalink: /yantar/
 ---
 

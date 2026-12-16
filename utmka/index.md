@@ -3,6 +3,7 @@ layout: page
 title: "UTMka — бесплатный конструктор UTM-меток с проверкой ошибок"
 description: "UTMka собирает ссылки с UTM-метками для рекламы и сразу показывает, какая ошибка в метке исказит отчёт в аналитике."
 lang: ru
+last_modified_at: "2026-12-16"
 permalink: /utmka/
 ---
 
